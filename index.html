@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document Intelligence PRO</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <div class="left-panel">
+    <h2>⚙️ Configuration</h2>
+
+    <label>Endpoint</label>
+    <input type="text" id="endpoint" placeholder="Enter Endpoint URL" />
+
+    <label>API Key</label>
+    <input type="password" id="apiKey" placeholder="Enter API Key" />
+
+    <button class="connect-btn" onclick="connect()">Connect</button>
+
+    <p id="status" class="status"></p>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="right-panel">
+    <h1>Document Intelligence PRO</h1>
+    <p class="subtitle">Upload your document for AI analysis</p>
+
+    <div class="upload-box" id="dropArea">
+      <p>Drag & Drop File</p>
+      <input type="file" id="fileInput" />
+      <button onclick="analyzeDocument()">Analyze Document</button>
+    </div>
+
+    <div class="loader" id="loader"></div>
+
+    <div class="output-box">
+      <div class="output-header">
+        <h3>Extracted Text</h3>
+        <button onclick="copyText()">Copy</button>
+      </div>
+      <div id="result" class="result"></div>
+    </div>
+
+    <!-- FOOTER -->
+    <p class="footer">✨ Created by Protistha</p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
